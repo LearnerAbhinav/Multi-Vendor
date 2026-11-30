@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "skills": {
+    "neon": {
+      "version": "latest",
+      "source": "https://neon.com/.well-known/agent-skills/neon/SKILL.md"
+    },
+    "neon-postgres": {
+      "version": "latest",
+      "source": "https://neon.com/.well-known/agent-skills/neon-postgres/SKILL.md"
+    },
+    "neon-auth": {
+      "version": "latest",
+      "source": "https://neon.com/.well-known/agent-skills/neon-auth/SKILL.md"
+    },
+    "neon-object-storage": {
+      "version": "latest",
+      "source": "https://neon.com/.well-known/agent-skills/neon-object-storage/SKILL.md"
+    },
+    "neon-ai-gateway": {
+      "version": "latest",
+      "source": "https://neon.com/.well-known/agent-skills/neon-ai-gateway/SKILL.md"
+    },
+    "neon-functions": {
+      "version": "latest",
+      "source": "https://neon.com/.well-known/agent-skills/neon-functions/SKILL.md"
+    },
+    "neon-realtime": {
+      "version": "latest",
+      "source": "https://neon.com/.well-known/agent-skills/neon-realtime/SKILL.md"
+    }
+  }
+}
