@@ -1,0 +1,73 @@
+<svg width="800" height="800" viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fdfbf7"/>
+      <stop offset="50%" stop-color="#f7f2ea"/>
+      <stop offset="100%" stop-color="#eee5d8"/>
+    </linearGradient>
+    <linearGradient id="kraft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#dfcaa7"/>
+      <stop offset="50%" stop-color="#ceb58c"/>
+      <stop offset="100%" stop-color="#ba9e73"/>
+    </linearGradient>
+    <filter id="shadow3" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="8" dy="20" stdDeviation="18" flood-color="#3d2d1d" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#bg3)"/>
+  <ellipse cx="400" cy="650" rx="300" ry="60" fill="#d8cbba" opacity="0.6"/>
+
+  <!-- Wildflowers Sprouting behind the notebook -->
+  <g transform="translate(180, 200)">
+    <!-- Stems -->
+    <path d="M 80 200 Q 60 120 40 60" stroke="#4ade80" stroke-width="3" fill="none"/>
+    <path d="M 100 200 Q 120 100 150 40" stroke="#22c55e" stroke-width="3.5" fill="none"/>
+    <path d="M 90 200 Q 100 80 80 20" stroke="#16a34a" stroke-width="3" fill="none"/>
+    <!-- Petals -->
+    <circle cx="40" cy="60" r="14" fill="#fb7185"/>
+    <circle cx="40" cy="60" r="6" fill="#fef08a"/>
+    <circle cx="150" cy="40" r="16" fill="#a855f7"/>
+    <circle cx="150" cy="40" r="7" fill="#fef08a"/>
+    <circle cx="80" cy="20" r="18" fill="#38bdf8"/>
+    <circle cx="80" cy="20" r="7" fill="#fef08a"/>
+  </g>
+
+  <!-- Open/Angled Notebook -->
+  <g transform="rotate(-6 400 440)" filter="url(#shadow3)">
+    <!-- Book Back Pages -->
+    <rect x="235" y="225" width="340" height="460" rx="14" fill="#f5eedf" stroke="#d5c7b2" stroke-width="1"/>
+    <rect x="230" y="220" width="340" height="460" rx="14" fill="#faf6ed" stroke="#d5c7b2" stroke-width="1"/>
+    <!-- Kraft Cover -->
+    <rect x="220" y="210" width="340" height="460" rx="14" fill="url(#kraft)"/>
+    
+    <!-- Flecked Seeds embedded in paper texture -->
+    <ellipse cx="260" cy="270" rx="4" ry="2" fill="#5c4028" transform="rotate(25 260 270)"/>
+    <ellipse cx="320" cy="340" rx="3.5" ry="1.8" fill="#44301d" transform="rotate(-40 320 340)"/>
+    <ellipse cx="440" cy="280" rx="4" ry="2.2" fill="#3d2a1a" transform="rotate(15 440 280)"/>
+    <ellipse cx="490" cy="380" rx="3.8" ry="2" fill="#5c4028" transform="rotate(-20 490 380)"/>
+    <ellipse cx="300" cy="500" rx="4.2" ry="2.1" fill="#44301d" transform="rotate(35 300 500)"/>
+    <ellipse cx="420" cy="560" rx="3.5" ry="1.8" fill="#5c4028" transform="rotate(-10 420 560)"/>
+    <ellipse cx="370" cy="420" rx="4" ry="2" fill="#3d2a1a" transform="rotate(50 370 420)"/>
+    <ellipse cx="250" cy="600" rx="4.5" ry="2.2" fill="#44301d" transform="rotate(-30 250 600)"/>
+    <ellipse cx="500" cy="580" rx="4" ry="2" fill="#5c4028" transform="rotate(45 500 580)"/>
+
+    <!-- Spine binding thread -->
+    <line x1="245" y1="210" x2="245" y2="670" stroke="#8c6f4a" stroke-width="3" stroke-dasharray="12 8"/>
+
+    <!-- Debossed Title -->
+    <rect x="280" y="320" width="220" height="180" rx="8" fill="#c4aa82" stroke="#a98d65" stroke-width="1.5" opacity="0.5"/>
+    <text x="390" y="390" font-family="serif" font-size="24" font-weight="bold" fill="#4a3721" text-anchor="middle" letter-spacing="3">PLANT ME</text>
+    <text x="390" y="425" font-family="sans-serif" font-size="12" fill="#695133" text-anchor="middle" letter-spacing="1">100% Recycled Seed Paper</text>
+    <path d="M 360 450 Q 390 435 420 450" stroke="#695133" stroke-width="2" fill="none"/>
+    <circle cx="390" cy="442" r="3" fill="#15803d"/>
+  </g>
+
+  <!-- Plantable Badge -->
+  <g transform="translate(610, 140)" filter="url(#shadow3)">
+    <circle cx="45" cy="45" r="40" fill="#16a34a"/>
+    <circle cx="45" cy="45" r="36" fill="none" stroke="#bbf7d0" stroke-width="2" stroke-dasharray="4 2"/>
+    <text x="45" y="42" font-family="sans-serif" font-weight="bold" font-size="10" fill="#ffffff" text-anchor="middle">GROWS INTO</text>
+    <text x="45" y="56" font-family="sans-serif" font-weight="bold" font-size="9" fill="#dcfce7" text-anchor="middle">FLOWERS 🌱</text>
+  </g>
+</svg>

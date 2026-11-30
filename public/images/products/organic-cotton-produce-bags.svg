@@ -1,0 +1,65 @@
+<svg width="800" height="800" viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#faf8f5"/>
+      <stop offset="50%" stop-color="#f2ebe2"/>
+      <stop offset="100%" stop-color="#e8dfd3"/>
+    </linearGradient>
+    <pattern id="meshPattern" width="16" height="16" patternUnits="userSpaceOnUse">
+      <path d="M 0 8 Q 8 0 16 8 Q 8 16 0 8 Z" fill="none" stroke="#d5c4af" stroke-width="1.8"/>
+      <circle cx="8" cy="8" r="1.2" fill="#bfaea0"/>
+    </pattern>
+    <filter id="shadow2" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#4a3b2c" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#bg2)"/>
+  <ellipse cx="400" cy="650" rx="300" ry="70" fill="#dfd2c4" opacity="0.6"/>
+
+  <!-- Main Bag Body -->
+  <g filter="url(#shadow2)">
+    <!-- Base cotton layer -->
+    <path d="M 240 280 C 200 420, 210 600, 310 640 C 400 665, 520 650, 580 610 C 640 550, 610 380, 560 280 Z" fill="#f7f3ec"/>
+    <!-- Mesh overlay -->
+    <path d="M 240 280 C 200 420, 210 600, 310 640 C 400 665, 520 650, 580 610 C 640 550, 610 380, 560 280 Z" fill="url(#meshPattern)"/>
+
+    <!-- Fresh apples inside mesh -->
+    <!-- Green Apple -->
+    <g transform="translate(320, 420)">
+      <circle cx="50" cy="50" r="46" fill="#84cc16"/>
+      <circle cx="45" cy="45" r="42" fill="#a3e635" opacity="0.6"/>
+      <path d="M 50 8 C 50 0, 62 -10, 66 -4" stroke="#713f12" stroke-width="3" fill="none"/>
+      <path d="M 64 -6 C 74 -16, 86 -6, 76 0 Z" fill="#4d7c0f"/>
+    </g>
+    <!-- Red Apple -->
+    <g transform="translate(420, 440)">
+      <circle cx="55" cy="55" r="50" fill="#dc2626"/>
+      <circle cx="50" cy="50" r="44" fill="#ef4444" opacity="0.6"/>
+      <path d="M 55 10 C 55 2, 67 -8, 71 -2" stroke="#713f12" stroke-width="3" fill="none"/>
+    </g>
+    <!-- Orange/Citrus -->
+    <g transform="translate(340, 510)">
+      <circle cx="45" cy="45" r="42" fill="#ea580c"/>
+      <circle cx="40" cy="40" r="36" fill="#f97316" opacity="0.5"/>
+    </g>
+
+    <!-- Top Drawstring Hem -->
+    <path d="M 230 280 C 260 260, 540 260, 570 280 L 560 310 C 520 295, 270 295, 240 310 Z" fill="#ebe1d3" stroke="#d5c4af" stroke-width="2"/>
+    <!-- Cotton Drawstring ropes -->
+    <path d="M 230 285 C 170 300, 160 360, 190 390 C 210 400, 220 370, 200 350" stroke="#cbb8a3" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <path d="M 570 285 C 620 300, 630 350, 600 380" stroke="#cbb8a3" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <!-- Organic Cotton Fabric Tag -->
+    <rect x="235" y="440" width="30" height="48" rx="2" fill="#ffffff" stroke="#e5ded6" stroke-width="1"/>
+    <path d="M 243 455 C 243 450, 255 450, 255 455 C 255 465, 243 465, 243 455 Z" fill="#15803d"/>
+    <text x="250" y="476" font-family="sans-serif" font-size="6" font-weight="bold" fill="#15803d" text-anchor="middle">GOTS</text>
+  </g>
+
+  <!-- Trust badge -->
+  <g transform="translate(610, 140)" filter="url(#shadow2)">
+    <circle cx="45" cy="45" r="40" fill="#15803d"/>
+    <circle cx="45" cy="45" r="36" fill="none" stroke="#86efac" stroke-width="2" stroke-dasharray="4 2"/>
+    <text x="45" y="42" font-family="sans-serif" font-weight="bold" font-size="10" fill="#ffffff" text-anchor="middle">100% GOTS</text>
+    <text x="45" y="56" font-family="sans-serif" font-weight="bold" font-size="9" fill="#bbf7d0" text-anchor="middle">ORGANIC</text>
+  </g>
+</svg>

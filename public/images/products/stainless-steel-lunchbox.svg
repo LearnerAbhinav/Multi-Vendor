@@ -1,0 +1,77 @@
+<svg width="800" height="800" viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="50%" stop-color="#edf2f7"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#94a3b8"/>
+      <stop offset="25%" stop-color="#e2e8f0"/>
+      <stop offset="50%" stop-color="#ffffff"/>
+      <stop offset="75%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+    <linearGradient id="steelDark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#64748b"/>
+      <stop offset="50%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#475569"/>
+    </linearGradient>
+    <filter id="shadow4" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="20" stdDeviation="20" flood-color="#0f172a" flood-opacity="0.15"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#bg4)"/>
+  <ellipse cx="400" cy="670" rx="280" ry="60" fill="#cbd5e1" opacity="0.6"/>
+
+  <!-- 3-Tier Stainless Steel Tiffin -->
+  <g filter="url(#shadow4)" transform="translate(400, 440)">
+    <!-- Bottom Tier (Tier 3) -->
+    <g transform="translate(0, 110)">
+      <ellipse cx="0" cy="50" rx="170" ry="40" fill="url(#steelDark)"/>
+      <path d="M -170 0 C -170 30, -140 70, 0 70 C 140 70, 170 30, 170 0 L 170 -60 C 170 -30, 140 10, 0 10 C -140 10, -170 -30, -170 -60 Z" fill="url(#steel)"/>
+      <ellipse cx="0" cy="-60" rx="170" ry="35" fill="url(#steelDark)"/>
+    </g>
+
+    <!-- Middle Tier (Tier 2) -->
+    <g transform="translate(0, 20)">
+      <path d="M -170 0 C -170 30, -140 70, 0 70 C 140 70, 170 30, 170 0 L 170 -60 C 170 -30, 140 10, 0 10 C -140 10, -170 -30, -170 -60 Z" fill="url(#steel)"/>
+      <ellipse cx="0" cy="-60" rx="170" ry="35" fill="url(#steelDark)"/>
+    </g>
+
+    <!-- Top Tier (Tier 1) -->
+    <g transform="translate(0, -70)">
+      <path d="M -170 0 C -170 30, -140 70, 0 70 C 140 70, 170 30, 170 0 L 170 -60 C 170 -30, 140 10, 0 10 C -140 10, -170 -30, -170 -60 Z" fill="url(#steel)"/>
+      <!-- Top Lid (Domed) -->
+      <path d="M -170 -60 C -170 -110, -100 -120, 0 -120 C 100 -120, 170 -110, 170 -60 Z" fill="url(#steel)"/>
+      <ellipse cx="0" cy="-60" rx="170" ry="35" fill="#f8fafc" opacity="0.4"/>
+    </g>
+
+    <!-- Heavy Duty Metal Clamps & Side Frame -->
+    <!-- Left vertical locking bar -->
+    <rect x="-182" y="-120" width="14" height="270" rx="7" fill="url(#steelDark)"/>
+    <circle cx="-175" cy="-110" r="10" fill="url(#steel)"/>
+    <circle cx="-175" cy="140" r="10" fill="url(#steel)"/>
+
+    <!-- Right vertical locking bar -->
+    <rect x="168" y="-120" width="14" height="270" rx="7" fill="url(#steelDark)"/>
+    <circle cx="175" cy="-110" r="10" fill="url(#steel)"/>
+    <circle cx="175" cy="140" r="10" fill="url(#steel)"/>
+
+    <!-- Top Ergonomic Carry Handle -->
+    <path d="M -90 -160 C -90 -230, 90 -230, 90 -160 L 70 -160 C 70 -210, -70 -210, -70 -160 Z" fill="url(#steelDark)"/>
+    <rect x="-35" y="-222" width="70" height="14" rx="7" fill="#475569"/>
+
+    <!-- Laser Engraved Logo -->
+    <text x="0" y="30" font-family="sans-serif" font-weight="bold" font-size="12" fill="#475569" text-anchor="middle" letter-spacing="4">GRADE 304 STEEL</text>
+  </g>
+
+  <!-- Plastic Free Badge -->
+  <g transform="translate(610, 140)" filter="url(#shadow4)">
+    <circle cx="45" cy="45" r="40" fill="#0f766e"/>
+    <circle cx="45" cy="45" r="36" fill="none" stroke="#5eead4" stroke-width="2" stroke-dasharray="4 2"/>
+    <text x="45" y="42" font-family="sans-serif" font-weight="bold" font-size="10" fill="#ffffff" text-anchor="middle">LEAKPROOF</text>
+    <text x="45" y="56" font-family="sans-serif" font-weight="bold" font-size="9" fill="#99f6e4" text-anchor="middle">100% TOXIN-FREE</text>
+  </g>
+</svg>

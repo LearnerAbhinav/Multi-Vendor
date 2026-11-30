@@ -1,0 +1,88 @@
+<svg width="800" height="800" viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f4f7f4"/>
+      <stop offset="50%" stop-color="#e8f0e8"/>
+      <stop offset="100%" stop-color="#dce9dc"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c99e69"/>
+      <stop offset="35%" stop-color="#dfbe8b"/>
+      <stop offset="70%" stop-color="#c4975f"/>
+      <stop offset="100%" stop-color="#ad804b"/>
+    </linearGradient>
+    <linearGradient id="wood2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b88d57"/>
+      <stop offset="50%" stop-color="#d4af7a"/>
+      <stop offset="100%" stop-color="#9e733d"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#48a05c"/>
+      <stop offset="100%" stop-color="#1e5f30"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#0f2b18" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  
+  <!-- Background with subtle circular podium -->
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <ellipse cx="400" cy="620" rx="280" ry="80" fill="#cfdecb" opacity="0.6"/>
+  <ellipse cx="400" cy="600" rx="240" ry="60" fill="#ffffff" opacity="0.8" filter="url(#shadow)"/>
+
+  <!-- Botanical Leaf Accent (Behind) -->
+  <path d="M 160 520 C 140 380, 240 280, 360 260 C 330 350, 260 450, 160 520 Z" fill="url(#leaf)" opacity="0.85"/>
+  <path d="M 160 520 Q 250 380 360 260" stroke="#a3d9ab" stroke-width="3" fill="none" opacity="0.6"/>
+
+  <!-- Toothbrush 1 (Angled Left) -->
+  <g transform="rotate(-18 360 440)" filter="url(#shadow)">
+    <!-- Handle -->
+    <rect x="345" y="240" width="28" height="340" rx="14" fill="url(#wood)"/>
+    <!-- Ergonomic curve -->
+    <path d="M 345 320 Q 340 400 347 480 Q 352 540 357 580 L 365 580 Q 370 540 373 480 Q 380 400 373 320 Z" fill="url(#wood2)" opacity="0.6"/>
+    <!-- Head -->
+    <path d="M 346 250 C 344 200, 374 200, 372 250 Z" fill="url(#wood)"/>
+    <!-- Charcoal Bristles (Wavy Multi-cluster) -->
+    <rect x="348" y="165" width="22" height="42" rx="4" fill="#2d3748"/>
+    <path d="M 348 165 Q 359 155 370 165 L 370 180 L 348 180 Z" fill="#1a202c"/>
+    <line x1="353" y1="165" x2="353" y2="205" stroke="#4a5568" stroke-width="1.5"/>
+    <line x1="359" y1="165" x2="359" y2="205" stroke="#4a5568" stroke-width="1.5"/>
+    <line x1="365" y1="165" x2="365" y2="205" stroke="#4a5568" stroke-width="1.5"/>
+    <!-- Laser engraved branding tag -->
+    <text x="359" y="520" font-family="sans-serif" font-size="8" fill="#755127" text-anchor="middle" letter-spacing="2" transform="rotate(-90 359 520)">GREENMARKET</text>
+  </g>
+
+  <!-- Toothbrush 2 (Center Straight) -->
+  <g transform="rotate(4 420 440)" filter="url(#shadow)">
+    <!-- Handle -->
+    <rect x="405" y="220" width="30" height="360" rx="15" fill="url(#wood)"/>
+    <!-- Head -->
+    <path d="M 406 230 C 404 180, 436 180, 434 230 Z" fill="url(#wood)"/>
+    <!-- Natural Bristles -->
+    <rect x="409" y="145" width="22" height="44" rx="4" fill="#e2d6b5"/>
+    <path d="M 409 145 Q 420 135 431 145 L 431 160 L 409 160 Z" fill="#cfc199"/>
+    <line x1="414" y1="145" x2="414" y2="188" stroke="#ffffff" stroke-width="1.5" opacity="0.6"/>
+    <line x1="420" y1="145" x2="420" y2="188" stroke="#ffffff" stroke-width="1.5" opacity="0.6"/>
+    <line x1="426" y1="145" x2="426" y2="188" stroke="#ffffff" stroke-width="1.5" opacity="0.6"/>
+    <text x="420" y="520" font-family="sans-serif" font-size="8" fill="#755127" text-anchor="middle" letter-spacing="2" transform="rotate(-90 420 520)">100% ORGANIC</text>
+  </g>
+
+  <!-- Toothbrush 3 (Angled Right) -->
+  <g transform="rotate(22 470 450)" filter="url(#shadow)">
+    <!-- Handle -->
+    <rect x="460" y="240" width="28" height="340" rx="14" fill="url(#wood2)"/>
+    <!-- Head -->
+    <path d="M 461 250 C 459 200, 489 200, 487 250 Z" fill="url(#wood2)"/>
+    <!-- Charcoal Bristles -->
+    <rect x="463" y="165" width="22" height="42" rx="4" fill="#2d3748"/>
+    <path d="M 463 165 Q 474 155 485 165 L 485 180 L 463 180 Z" fill="#1a202c"/>
+  </g>
+
+  <!-- Eco badge floating -->
+  <g transform="translate(620, 140)" filter="url(#shadow)">
+    <circle cx="40" cy="40" r="38" fill="#1e5f30"/>
+    <circle cx="40" cy="40" r="34" fill="none" stroke="#68d391" stroke-width="2" stroke-dasharray="4 2"/>
+    <text x="40" y="36" font-family="sans-serif" font-weight="bold" font-size="11" fill="#ffffff" text-anchor="middle">ZERO</text>
+    <text x="40" y="52" font-family="sans-serif" font-weight="bold" font-size="10" fill="#a3d9ab" text-anchor="middle">PLASTIC</text>
+  </g>
+</svg>

@@ -1,0 +1,80 @@
+<svg width="800" height="800" viewBox="0 0 800 800" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg6" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8faf5"/>
+      <stop offset="50%" stop-color="#eef3e8"/>
+      <stop offset="100%" stop-color="#e2ecdb"/>
+    </linearGradient>
+    <linearGradient id="bamboo" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b88d57"/>
+      <stop offset="40%" stop-color="#dfbe8b"/>
+      <stop offset="80%" stop-color="#c99e69"/>
+      <stop offset="100%" stop-color="#9e733d"/>
+    </linearGradient>
+    <filter id="shadow6" x="-10%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="4" dy="18" stdDeviation="16" flood-color="#142c16" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#bg6)"/>
+  <ellipse cx="400" cy="650" rx="300" ry="60" fill="#cedbc7" opacity="0.6"/>
+
+  <!-- Linen Carry Pouch / Roll Base -->
+  <g filter="url(#shadow6)">
+    <rect x="180" y="240" width="440" height="420" rx="20" fill="#f4ebd9" stroke="#dfd4be" stroke-width="2"/>
+    <!-- Pouch stitching -->
+    <rect x="195" y="255" width="410" height="390" rx="14" fill="none" stroke="#bfa888" stroke-width="1.8" stroke-dasharray="6 4"/>
+    <!-- Dark green cotton wrap tie -->
+    <rect x="140" y="420" width="520" height="36" rx="4" fill="#2d5a36"/>
+    <circle cx="400" cy="438" r="14" fill="#1b3d22"/>
+  </g>
+
+  <!-- Cutlery Items Laid Out -->
+  <!-- 1. Fork -->
+  <g transform="translate(230, 160)" filter="url(#shadow6)">
+    <!-- Handle -->
+    <rect x="22" y="140" width="16" height="300" rx="8" fill="url(#bamboo)"/>
+    <!-- Fork Head & Prongs -->
+    <path d="M 12 140 C 12 90, 48 90, 48 140 Z" fill="url(#bamboo)"/>
+    <!-- 4 Tines/Prongs -->
+    <rect x="15" y="40" width="5" height="75" rx="2.5" fill="url(#bamboo)"/>
+    <rect x="23" y="40" width="5" height="75" rx="2.5" fill="url(#bamboo)"/>
+    <rect x="31" y="40" width="5" height="75" rx="2.5" fill="url(#bamboo)"/>
+    <rect x="39" y="40" width="5" height="75" rx="2.5" fill="url(#bamboo)"/>
+  </g>
+
+  <!-- 2. Spoon -->
+  <g transform="translate(320, 160)" filter="url(#shadow6)">
+    <!-- Handle -->
+    <rect x="22" y="140" width="16" height="300" rx="8" fill="url(#bamboo)"/>
+    <!-- Spoon Bowl -->
+    <ellipse cx="30" cy="90" rx="24" ry="48" fill="url(#bamboo)"/>
+    <ellipse cx="30" cy="90" rx="18" ry="40" fill="#dfbe8b" opacity="0.4"/>
+  </g>
+
+  <!-- 3. Knife -->
+  <g transform="translate(410, 160)" filter="url(#shadow6)">
+    <!-- Handle -->
+    <rect x="22" y="140" width="16" height="300" rx="8" fill="url(#bamboo)"/>
+    <!-- Knife Blade -->
+    <path d="M 22 140 C 22 40, 42 60, 42 140 Z" fill="url(#bamboo)"/>
+    <!-- Serrations -->
+    <path d="M 42 80 L 40 85 L 42 90 L 40 95 L 42 100 L 40 105 L 42 110" stroke="#755127" stroke-width="1.5"/>
+  </g>
+
+  <!-- 4. Chopsticks -->
+  <g transform="translate(500, 160)" filter="url(#shadow6)">
+    <!-- Chopstick 1 -->
+    <polygon points="18,40 25,40 21,440 18,440" fill="url(#bamboo)"/>
+    <!-- Chopstick 2 -->
+    <polygon points="32,40 39,40 35,440 32,440" fill="url(#bamboo)"/>
+  </g>
+
+  <!-- Eco Travel Badge -->
+  <g transform="translate(610, 140)" filter="url(#shadow6)">
+    <circle cx="45" cy="45" r="40" fill="#166534"/>
+    <circle cx="45" cy="45" r="36" fill="none" stroke="#86efac" stroke-width="2" stroke-dasharray="4 2"/>
+    <text x="45" y="42" font-family="sans-serif" font-weight="bold" font-size="10" fill="#ffffff" text-anchor="middle">TRAVEL &amp;</text>
+    <text x="45" y="56" font-family="sans-serif" font-weight="bold" font-size="9" fill="#bbf7d0" text-anchor="middle">ZERO WASTE</text>
+  </g>
+</svg>
